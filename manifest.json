@@ -1,0 +1,43 @@
+{
+  "name": "DGBOT - AI Chatbot Assistant",
+  "short_name": "DGBOT",
+  "description": "Your AI Chatbot Assistant with a modern interface",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f0f0f",
+  "theme_color": "#B8860B",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%238B0000' width='192' height='192'/><text x='96' y='120' font-size='80' fill='%23FFD700' text-anchor='middle' font-weight='bold'>DG</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%238B0000' width='512' height='512'/><text x='256' y='340' font-size='220' fill='%23FFD700' text-anchor='middle' font-weight='bold'>DG</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%230f0f0f' width='540' height='720'/><rect fill='url(%23grad)' width='540' height='60'/><text x='270' y='40' font-size='24' fill='%23FFD700' text-anchor='middle' font-weight='bold'>DGBOT</text><circle cx='100' cy='150' r='30' fill='%232a2a2a'/><text x='150' y='160' font-size='14' fill='%23e0e0e0'>Hello! How can I help?</text><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='0%'><stop offset='0%' style='stop-color:%238B0000'/><stop offset='100%' style='stop-color:%23B8860B'/></linearGradient></defs></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "New Chat",
+      "short_name": "Chat",
+      "description": "Start a new conversation",
+      "url": "./index.html",
+      "icons": []
+    }
+  ]
+}
